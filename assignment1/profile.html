@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+  </head>
+  <body>
+    <header>
+      <section id="top">
+      <h1>Pragyan Raj Niroula</h1>
+      </section>  
+      <p>I am a computer engineering student learning to build for the web.</p>
+      <nav>
+        <a href="#about">About |</a>
+        <a href="#education">Education |</a>
+        <a href="#interest">Interests |</a>
+        <a href="#contacts">Contacts</a>
+      </nav>
+    </header>
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="images/pic.jpg.jpg" alt="Profile Picture" width="150">
+            <p>I am a third year computer engineering student. I enjoy solving problems and I am currently learning to code and studying web development in this semester. I love listening to music and watch football and F1.</p>
+            <p>Visit <a href="docs.html" target="_blank" rel="noopener noreferrer">MDN Web Docs</a> my favourite place to learn HTML.</p>
+        </section>
+        <section id="education">
+            <h2>Education</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Level</th>
+                        <th>Instituition</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Bachelor (running)</td>
+                        <td>ACEM</td>
+                        <td>2023-present</td>
+                    </tr>
+                    <tr>
+                        <td>+2 Science</td>
+                        <td>CCRC</td>
+                        <td>2021-2023</td>
+                    </tr>
+                    <tr>
+                        <td>SEE</td>
+                        <td>GEMS</td>
+                        <td>2011-2021</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section id="interest">
+            <h2>Interests and Goals</h2>
+            <h3>My hobbies</h3>
+            <ul>
+                <li>Watching F1</li>
+                <li>Listening to music while going for a walk</li>
+                <li>Photography</li>
+                <li>Bike rides</li>
+            </ul>
+            <h3>My goals this semester</h3>
+            <ol>
+                <li>Build my own portfolio website</li>
+                <li>Get much better and comfortable at coding </li>
+                <li>Learn to manage time </li>
+        </section>
+        <section id="contacts">
+            <h2>Contact Me</h2>
+            <form action="#" method="post">
+                <label for="fname">Full Name:</label>
+                <input type="text" id="fname" name="name" required><br /><br />
+                <label for="fmail">Email:</label>
+                <input type="email" id="fmail" name="email" required><br /><br />
+                <label for="phone">Phone (10 digits):</label>
+                <input type="tel" id="phone" maxlength="10" minlength="10" name="phone" pattern="[0-9]{10}" required><br /><br />
+                <fieldset>
+                    <legend>Gender</legend>
+                    <input type="radio" id="male" name="same" value="M">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="same" value="F">
+                    <label for="female">Female</label>
+                    <input type="radio" id="other" name="same" value="O">
+                    <label for="other">Other</label> 
+                </fieldset><br />
+                <label for="program">Program:</label>
+                <select id="program" name="program" required>
+                    <option value="">--Select--</option>
+                    <option value="Computer">BCT</option>
+                    <option value="Electronics">BEI</option>
+                    <option value="Civil">BCE</option>
+                </select> <br /><br /> 
+                <fieldset>
+                    <legend>Interests</legend>
+                    <input type="checkbox" id="WD" name="interest" value="1">
+                    <label for="WD">Web Development</label>
+                    <input type="checkbox" id="AI" name="interest" value="2">
+                    <label for="AI">AI</label>
+                    <input type="checkbox" id="networks" name="interest" value="3">
+                    <label for="networks">Networks</label>
+                </fieldset><br />
+                <label for="fmsg">Message:</label><br />
+                <textarea id="fmsg" name="message" rows="4"></textarea><br /><br />
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Pragyan Raj Niroula | <a href="#top">Back to top</a></p>
+        
+    </footer>
+  </body>
+</html>
